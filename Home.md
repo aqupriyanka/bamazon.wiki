@@ -6,4 +6,5 @@ This Amazon-like storefront CLI APP with the MySQL database. The app will take i
 
 1. Customer:: can place an Order.
 
-![Creating an Order](https://gyazo.com/17c5ca71f9c546e1483ff4511b59953f)
+![Creating an Order](https://gyazo.com/17c5ca71f9c546e1483ff4511b59953f
+![](https://gyazo.com/17c5ca71f9c546e1483ff4511b59953f))
