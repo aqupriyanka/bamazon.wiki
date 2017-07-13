@@ -11,7 +11,9 @@ This Amazon-like storefront CLI APP with the MySQL database. The app will take i
 2. Manager: can process following option
        
        * View Products for Sale 
-         [![https://gyazo.com/e613abf6ea47baf56891264d069dd1f0](https://i.gyazo.com/e613abf6ea47baf56891264d069dd1f0.gif)](https://gyazo.com/e613abf6ea47baf56891264d069dd1f0)
+         [![https://gyazo.com/e613abf6ea47baf56891264d069dd1f0]
+         (https://i.gyazo.com/e613abf6ea47baf56891264d069dd1f0.gif)]
+         (https://gyazo.com/e613abf6ea47baf56891264d069dd1f0)
        * View Low Inventory
        * Add to Inventory
        * Add New Product
