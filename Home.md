@@ -6,8 +6,8 @@ This Amazon-like storefront CLI APP with the MySQL database. The app will take i
 
 1. Customer:: can place an Order.
 
+![17c5ca71f9c546e1483ff4511b59953f](https://user-images.githubusercontent.com/12620590/28158201-d23a9eb4-676d-11e7-98ce-7494e3734a6a.gif)
 
-![Creating an Order](C:\Users\naresh.saggitarius\Downloads\17c5ca71f9c546e1483ff4511b59953f.gif)
 
 
 
